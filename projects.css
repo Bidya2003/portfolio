@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #ffffff;
+  color: #2a0202;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: #222;
+  color: #e6e4e4;
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: #d6d6d6;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #3406b3;
+}
+
+.pro_name {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 50px;
+    position: relative;
+    margin-top: 36px;
+}
+
+.pro_name::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: #0077ff;
+    display: block;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+.btn {
+    align-items:center;
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background-color: #0077ff;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #076907;
+}
+
+.texts {
+    text-align: center;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 0.5rem 0;
+  margin-top: 2rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
